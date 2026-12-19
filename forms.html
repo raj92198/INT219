@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>Registration form</title>
+</head>
+<body>
+    
+    <form action="">
+        <label for="name">Name:</label><br>
+        <input type="text" name="name" id="name" placeholder="write your name" required><br>
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email" placeholder="write your email" required><br>
+        <label for="password">Password:</label><br>
+        <input type="password" name="password" id="password" placeholder="your password" required><br>
+        <p>Account Type</p>
+        <input type="radio" id="persnol" name="account"  value="personal" checked>
+        <label for="persnol">personal account </label><br>
+        <input type="radio" name="account" id="secondry" value="secondry">
+        <label for="secondry"> secondry account </label><br>
+        <label for="country">Country:</label><br>
+        <select name="country" id="country">
+            <option value="your country">Select your country</option>
+            <option value="in">INDIA</option>
+            <option value="us">USA</option>
+            <option value="uk">UK</option>
+        </select>
+        <br>
+        <label for="bio">Short Bio :</label>
+        <textarea name="bio" id="bio" cols="30" rows="4"></textarea>
+        <br><br>
+        <input type="checkbox" name="terms" id="terms" required>
+        <label for="terms">all the information provided is correct</label>
+        <button type="submit">Registor</button>
+
+
+
+
+    </form>
+    
+</body>
+</html>
