@@ -4,41 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="form.css">
-    <title>Registration form</title>
+    <title>Registration Form</title>
 </head>
 <body>
-    
-    <form action="">
+
+    <h2>User Registration</h2>
+
+    <form action="#" method="post">
+
+        <!-- Name -->
         <label for="name">Name:</label><br>
-        <input type="text" name="name" id="name" placeholder="write your name" required><br>
+        <input type="text" name="name" id="name"
+            placeholder="Write your name" required>
+        <br><br>
+
+        <!-- Email -->
         <label for="email">Email:</label><br>
-        <input type="email" name="email" id="email" placeholder="write your email" required><br>
+        <input type="email" name="email" id="email"
+            placeholder="Write your email" required>
+        <br><br>
+
+        <!-- Password -->
         <label for="password">Password:</label><br>
-        <input type="password" name="password" id="password" placeholder="your password" required><br>
-        <p>Account Type</p>
-        <input type="radio" id="persnol" name="account"  value="personal" checked>
-        <label for="persnol">personal account </label><br>
-        <input type="radio" name="account" id="secondry" value="secondry">
-        <label for="secondry"> secondry account </label><br>
+        <input type="password" name="password" id="password"
+            placeholder="Enter your password" required>
+        <br><br>
+
+        <!-- Account Type -->
+        <p>Account Type:</p>
+
+        <input type="radio" id="personal" name="account"
+            value="personal" checked>
+        <label for="personal">Personal Account</label>
+        <br>
+
+        <input type="radio" id="secondary" name="account"
+            value="secondary">
+        <label for="secondary">Secondary Account</label>
+        <br><br>
+
+        <!-- Country -->
         <label for="country">Country:</label><br>
-        <select name="country" id="country">
-            <option value="your country">Select your country</option>
-            <option value="in">INDIA</option>
+
+        <select name="country" id="country" required>
+            <option value="" disabled selected>Select your country</option>
+            <option value="in">India</option>
             <option value="us">USA</option>
             <option value="uk">UK</option>
         </select>
-        <br>
-        <label for="bio">Short Bio :</label>
-        <textarea name="bio" id="bio" cols="30" rows="4"></textarea>
         <br><br>
+
+        <!-- Bio -->
+        <label for="bio">Short Bio:</label><br>
+
+        <textarea name="bio" id="bio"
+            cols="30" rows="4"
+            placeholder="Write something about yourself"></textarea>
+
+        <br><br>
+
+        <!-- Terms and Conditions -->
         <input type="checkbox" name="terms" id="terms" required>
-        <label for="terms">all the information provided is correct</label>
-        <button type="submit">Registor</button>
+        <label for="terms">
+            All the information provided is correct.
+        </label>
 
+        <br><br>
 
-
+        <!-- Submit Button -->
+        <button type="submit">Register</button>
 
     </form>
-    
+
 </body>
 </html>
